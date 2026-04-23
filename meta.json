@@ -2,7 +2,7 @@
 	"name": "Gimkit Cheat",
 	"namespace": "https://www.github.com/TheLazySquid/GimkitCheat/",
 	"match": [
-		"https://www.gimkit.com/join*"
+https://github.com/jm313297-debug/GimkitCheat/blob/9656ea026b0cec63debfac3bd6e2e2f5352cd1c3/meta.json#L5-L6		
 	],
 	"run-at": "document-start",
 	"description": "A userscript that allows you to cheat across various gimkit games",
